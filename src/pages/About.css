@@ -1,0 +1,72 @@
+.about-container {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2.25rem;
+  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(247,247,250,0.95));
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+  color: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  line-height: 1.75;
+}
+
+.about-container h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #0b1220;
+  margin-bottom: 0.5rem;
+}
+
+.about-container p:first-of-type {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.about-container p {
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+/* Small accent for lists or highlights */
+.about-accent {
+  display: inline-block;
+  height: 8px;
+  width: 48px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border-radius: 6px;
+  margin: 0.5rem 0 1rem 0;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    margin: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .about-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .about-container p:first-of-type {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-container {
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 8px;
+  }
+
+  .about-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .about-container p {
+    font-size: 0.95rem;
+  }
+}
